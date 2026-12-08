@@ -1,0 +1,4 @@
+interface:
+  display_name: "cn-cit-annual-settlement（年度汇算清缴与工商年报）"
+  short_description: "生成小微免填表单向导、A100000/A105000四大调增/A107040 一键复制 HTML 及工商年报万元换算。"
+  default_prompt: "请使用 $cn-cit-annual-settlement 生成本年度的企业所得税汇算清缴一键复制填报 HTML 及工商年报数据。"

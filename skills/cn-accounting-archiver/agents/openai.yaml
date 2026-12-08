@@ -1,0 +1,4 @@
+interface:
+  display_name: "cn-accounting-archiver（79号令电子会计档案装订）"
+  short_description: "生成法定5目录电子会计档案、中文大写记账凭证册 HTML、INDEX.csv 及 XML 原件缺失预警。"
+  default_prompt: "请使用 $cn-accounting-archiver 把本年度的记账凭证、数电发票原件和财务报表按 79 号令 5 目录装订归档。"

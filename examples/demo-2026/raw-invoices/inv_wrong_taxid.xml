@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EInvoice>
+  <Header>
+    <EInvoiceData>
+      <InvoiceNumber>26312000000010000003</InvoiceNumber>
+      <IssueTime>2026-11-20 14:00:00</IssueTime>
+      <InvoiceTypeName>电子发票（普通发票）</InvoiceTypeName>
+    </EInvoiceData>
+  </Header>
+  <EInvoiceData>
+    <SellerInformation>
+      <SellerName>示例文具店</SellerName>
+    </SellerInformation>
+    <BuyerInformation>
+      <BuyerName>无关公司</BuyerName>
+      <BuyerIdNum>91110105MA9999999X</BuyerIdNum>
+    </BuyerInformation>
+    <BasicInformation>
+      <TotalAmWithoutTax>291.26</TotalAmWithoutTax>
+      <TotalTaxAm>8.74</TotalTaxAm>
+      <TotalTax-includedAmount>300.00</TotalTax-includedAmount>
+    </BasicInformation>
+    <IssuItemInformation>
+      <ItemName>*纸制品*打印纸</ItemName>
+    </IssuItemInformation>
+  </EInvoiceData>
+</EInvoice>

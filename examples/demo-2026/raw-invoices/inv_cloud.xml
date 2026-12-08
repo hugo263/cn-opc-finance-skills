@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EInvoice>
+  <Header>
+    <EInvoiceData>
+      <InvoiceNumber>26312000000010000001</InvoiceNumber>
+      <IssueTime>2026-11-05 10:20:00</IssueTime>
+      <InvoiceTypeName>电子发票（普通发票）</InvoiceTypeName>
+    </EInvoiceData>
+  </Header>
+  <EInvoiceData>
+    <SellerInformation>
+      <SellerName>示例云计算科技有限公司</SellerName>
+      <SellerIdNum>91310101MA1CLOUD01</SellerIdNum>
+    </SellerInformation>
+    <BuyerInformation>
+      <BuyerName>示例极简科技（上海）有限公司</BuyerName>
+      <BuyerIdNum>91310115MA1K00000X</BuyerIdNum>
+    </BuyerInformation>
+    <BasicInformation>
+      <TotalAmWithoutTax>1132.08</TotalAmWithoutTax>
+      <TotalTaxAm>67.92</TotalTaxAm>
+      <TotalTax-includedAmount>1200.00</TotalTax-includedAmount>
+    </BasicInformation>
+    <IssuItemInformation>
+      <ItemName>*信息技术服务*云服务费</ItemName>
+    </IssuItemInformation>
+  </EInvoiceData>
+</EInvoice>

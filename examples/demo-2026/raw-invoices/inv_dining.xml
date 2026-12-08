@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EInvoice>
+  <Header>
+    <EInvoiceData>
+      <InvoiceNumber>26312000000010000002</InvoiceNumber>
+      <IssueTime>2026-11-18 19:30:00</IssueTime>
+      <InvoiceTypeName>电子发票（普通发票）</InvoiceTypeName>
+    </EInvoiceData>
+  </Header>
+  <EInvoiceData>
+    <SellerInformation>
+      <SellerName>示例商务咖啡馆</SellerName>
+      <SellerIdNum>91310101MA1DINING2</SellerIdNum>
+    </SellerInformation>
+    <BuyerInformation>
+      <BuyerName>示例极简科技（上海）有限公司</BuyerName>
+      <BuyerIdNum>91310115MA1K00000X</BuyerIdNum>
+    </BuyerInformation>
+    <BasicInformation>
+      <TotalAmWithoutTax>566.04</TotalAmWithoutTax>
+      <TotalTaxAm>33.96</TotalTaxAm>
+      <TotalTax-includedAmount>600.00</TotalTax-includedAmount>
+    </BasicInformation>
+    <IssuItemInformation>
+      <ItemName>*餐饮服务*商务简餐</ItemName>
+    </IssuItemInformation>
+  </EInvoiceData>
+</EInvoice>

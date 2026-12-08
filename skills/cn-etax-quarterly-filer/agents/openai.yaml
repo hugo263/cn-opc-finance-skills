@@ -1,0 +1,4 @@
+interface:
+  display_name: "cn-etax-quarterly-filer（小规模季报电子税局复制HTML）"
+  short_description: "6项报税前体检并生成带行次号的一键复制 HTML（增值税、A200000、资产负债表、利润表、现金流表）。"
+  default_prompt: "请使用 $cn-etax-quarterly-filer 生成本季度的电子税局一键复制填报 HTML（含增值税、A200000 季报和三大财报）。"

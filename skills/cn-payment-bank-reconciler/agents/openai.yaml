@@ -1,0 +1,4 @@
+interface:
+  display_name: "cn-payment-bank-reconciler（微信支付宝银行流水对账）"
+  short_description: "解析微信/支付宝商家账单与工行招行建行 CSV，自动核对手续费与 T+1 提现防止重复入账。"
+  default_prompt: "请使用 $cn-payment-bank-reconciler 对账本月的微信商户号、支付宝账单和银行对公流水 CSV，并生成平衡会计分录。"

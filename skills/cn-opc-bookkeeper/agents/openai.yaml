@@ -1,0 +1,4 @@
+interface:
+  display_name: "cn-opc-bookkeeper（一人公司现金制记账与防雷）"
+  short_description: "现金制平衡分录、海外 AI 垫款免税归还核算、5000元资产分界与 1221 股东借款红灯巡检。"
+  default_prompt: "请使用 $cn-opc-bookkeeper 初始化本地账套，把发票和海外 AI 工具垫付入账，并做一次完整的税务风险体检。"

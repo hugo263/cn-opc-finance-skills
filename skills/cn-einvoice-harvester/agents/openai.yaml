@@ -1,0 +1,4 @@
+interface:
+  display_name: "cn-einvoice-harvester（数电票抓取与抵扣分拣）"
+  short_description: "解析 XML/OFD 发票，剔除废行程单，校验税号抬头并按税前扣除限额分拣。"
+  default_prompt: "请使用 $cn-einvoice-harvester 解析我指定目录下的数电发票 XML/OFD，过滤掉行程单和错抬头票据并更新到本地账套。"
